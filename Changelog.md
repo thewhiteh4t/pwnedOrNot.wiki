@@ -1,3 +1,9 @@
+version : 1.2.6
+* Upgraded to API v3
+---------------
+version : 1.2.5
+* Print message if dumps are not accessible 
+---------------
 version : 1.2.4
 * Changed User Agent, because old UA resulted in Error 403
 ---------------
