@@ -1,3 +1,13 @@
+version : 1.2.9
+* code optimization
+* key is now stored in a json file
+---------------
+version : 1.2.8
+* truncateResponse parameter added in api call
+---------------
+version : 1.2.7
+* Headers fixed
+---------------
 version : 1.2.6
 * Upgraded to API v3
 ---------------
